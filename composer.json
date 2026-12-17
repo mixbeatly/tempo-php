@@ -1,0 +1,22 @@
+{
+    "name": "mixbeatly/tempo",
+    "description": "Musical timing helpers for PHP: beat and note lengths at any BPM, tap tempo, and speed-to-semitone math.",
+    "type": "library",
+    "keywords": ["bpm", "tempo", "music", "metronome", "delay", "pitch", "audio"],
+    "homepage": "https://mixbeatly.com/",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Geek Web",
+            "homepage": "https://mixbeatly.com/"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mixbeatly\\Tempo\\": "src/"
+        }
+    }
+}
